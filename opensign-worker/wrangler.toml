@@ -1,0 +1,14 @@
+name = "tbw-esign"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+ALLOWED_ORIGINS = "https://thomasbrownworks.com,https://www.thomasbrownworks.com"
+# Test against the sandbox first, then switch to production.
+# TODO(verify against the v1.1 docs): confirm both base URLs.
+OPENSIGN_BASE_URL = "https://sandbox.opensignlabs.com/api/v1.1"
+# OPENSIGN_BASE_URL = "https://app.opensignlabs.com/api/v1.1"
+
+# Secrets (not stored here). Run:
+#   npx wrangler secret put OPENSIGN_API_TOKEN
+#   npx wrangler secret put ACCESS_CODE

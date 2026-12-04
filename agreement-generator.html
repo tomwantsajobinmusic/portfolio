@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Creative Services Agreement</title>
+<style>
+:root{
+  --bg:#f4f2ee; --panel:#ffffff; --ink:#1b1b1b; --muted:#6b6760; --line:#e2ded6;
+  --accent:#1f1f1f; --accent-ink:#ffffff; --focus:#c2410c; --chip:#f1eee8; --warn:#8a4b0f; --warn-bg:#fdf3e6;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#141414; --panel:#1d1d1d; --ink:#ecebe8; --muted:#a19d95; --line:#2f2f2f;
+    --accent:#ecebe8; --accent-ink:#141414; --chip:#262626; --warn:#f3c58f; --warn-bg:#2b2116; }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Roboto,sans-serif}
+header.top{padding:28px 20px 8px;max-width:1400px;margin:0 auto}
+header.top h1{margin:0;font-size:26px;letter-spacing:-.02em}
+header.top p{margin:6px 0 0;color:var(--muted);max-width:760px}
+.layout{display:grid;grid-template-columns:minmax(340px,480px) 1fr;gap:24px;max-width:1400px;margin:0 auto;padding:16px 20px 60px}
+@media (max-width:900px){.layout{grid-template-columns:1fr;padding:12px 16px 80px}}
+form{display:flex;flex-direction:column;gap:14px}
+details{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+summary{cursor:pointer;padding:14px 16px;font-weight:650;list-style:none;display:flex;justify-content:space-between;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-weight:400;color:var(--muted);font-size:20px;line-height:1}
+details[open] summary::after{content:"–"}
+summary .num{display:inline-block;width:22px;color:var(--muted);font-weight:500}
+.body{padding:2px 16px 16px;display:grid;gap:12px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:480px){.row{grid-template-columns:1fr}}
+label{display:grid;gap:4px;font-size:13px;color:var(--muted)}
+label.inline{display:flex;align-items:center;gap:8px;color:var(--ink);font-size:14px}
+input[type=text],input[type=email],input[type=tel],input[type=number],input[type=date],input[type=time],input[type=url],select,textarea{
+  width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;font-size:14px}
+textarea{min-height:64px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--focus);outline-offset:-1px;border-color:transparent}
+input[type=checkbox],input[type=radio]{width:16px;height:16px;accent-color:var(--focus)}
+input[type=range]{width:100%;accent-color:var(--focus)}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg label{display:flex;align-items:center;gap:6px;padding:7px 11px;border:1px solid var(--line);border-radius:999px;background:var(--chip);color:var(--ink);font-size:13px;cursor:pointer}
+.seg label:has(input:checked){border-color:var(--focus);box-shadow:inset 0 0 0 1px var(--focus)}
+.sub{border-left:2px solid var(--line);padding-left:12px;display:grid;gap:12px}
+.hint{font-size:12px;color:var(--muted);margin:-4px 0 0}
+.warn{font-size:12.5px;background:var(--warn-bg);color:var(--warn);padding:9px 11px;border-radius:8px}
+.pill{font-variant-numeric:tabular-nums;font-weight:600;color:var(--ink)}
+.hidden{display:none!important}
+.toolbar{position:sticky;top:0;z-index:5;display:flex;gap:8px;flex-wrap:wrap;padding:10px 0;background:var(--bg)}
+button{font:inherit;font-size:14px;padding:9px 14px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+button.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+button:hover{filter:brightness(.97)}
+.status{align-self:center;font-size:12px;color:var(--muted)}
+/* paper */
+.paper{background:#fff;color:#1a1a1a;border-radius:4px;box-shadow:0 1px 2px rgba(0,0,0,.06),0 8px 30px rgba(0,0,0,.08);
+  padding:56px 64px;font:14.5px/1.6 Georgia,"Times New Roman",serif;max-width:860px}
+@media (max-width:600px){.paper{padding:28px 20px}}
+.paper h2{font:700 20px/1.25 Georgia,serif;text-align:center;letter-spacing:.04em;text-transform:uppercase;margin:0 0 4px}
+.paper .subtitle{text-align:center;color:#555;margin:0 0 26px;font-size:13px}
+.paper h3{font:700 14px/1.3 -apple-system,BlinkMacSystemFont,"Inter",sans-serif;text-transform:uppercase;letter-spacing:.06em;margin:24px 0 8px;color:#222}
+.paper p{margin:0 0 9px}
+.paper ul{margin:0 0 9px;padding-left:20px}
+.paper li{margin:2px 0}
+.paper table{width:100%;border-collapse:collapse;margin:4px 0 10px;font-size:14px}
+.paper td{padding:6px 8px;border-bottom:1px solid #e6e6e6;vertical-align:top}
+.paper td:first-child{color:#555;width:42%}
+.paper .blank{color:#b45309;background:#fff7ed;padding:0 3px;border-radius:2px}
+.paper .total td{font-weight:700;color:#111}
+.paper .sig{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:30px}
+@media (max-width:600px){.paper .sig{grid-template-columns:1fr}}
+.paper .sig .line{border-bottom:1px solid #222;height:38px}
+.paper .sig small{display:block;color:#555;font-size:12px;margin-top:4px}
+.paper .disclaimer{font-size:11.5px;color:#777;border-top:1px solid #e6e6e6;margin-top:28px;padding-top:10px}
+.paper a{color:#1a1a1a}
+dialog{border:1px solid var(--line);border-radius:14px;background:var(--panel);color:var(--ink);padding:22px;width:min(520px,calc(100vw - 32px))}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+dialog h2{margin:0 0 6px;font-size:19px}
+.dlg-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:480px){.dlg-grid{grid-template-columns:1fr}}
+.dlg-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:14px}
+.dlg-msg{font-size:13px;margin:10px 0 0;min-height:1em;word-break:break-word}
+.dlg-msg.err{color:#c2410c}
+.dlg-msg.ok{color:#15803d}
+/* PDF export: fixed letter-width page, no screen chrome */
+.paper.pdf{box-shadow:none;border-radius:0;padding:0;width:701px;max-width:none;font-size:13.5px}
+.paper.pdf .blank{background:none;color:#000}
+.paper.pdf .sig{grid-template-columns:1fr 1fr}
+.mobile-jump{display:none}
+@media (max-width:900px){.mobile-jump{display:block;position:fixed;bottom:16px;right:16px;z-index:10;box-shadow:0 4px 14px rgba(0,0,0,.2)}}
+@media print{
+  body{background:#fff}
+  header.top,form,.toolbar,.mobile-jump{display:none!important}
+  .layout{display:block;padding:0;max-width:none}
+  .paper{box-shadow:none;padding:0;max-width:none;font-size:12pt}
+  .paper .blank{background:none;color:#000}
+  .paper h3{break-after:avoid}
+  .paper .sig{break-inside:avoid}
+  @page{margin:.75in}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>Creative Services Agreement Generator</h1>
+  <p>Photo &amp; multi-cam video. Fill out the left side and the agreement on the right updates live. Your draft is saved in this browser only. Nothing is sent anywhere. Use <b>Print / Save PDF</b> to export.</p>
+</header>
+
+<div class="layout">
+<form id="f" autocomplete="off">
+
+  <details open>
+    <summary><span><span class="num">1</span>Parties</span></summary>
+    <div class="body">
+      <div class="row">
+        <label>Your name (Creator)<input type="text" name="cName" placeholder="Jane Doe"></label>
+        <label>Business name (optional)<input type="text" name="cBiz" placeholder="Doe Visuals LLC"></label>
+      </div>
+      <div class="row">
+        <label>Your email<input type="email" name="cEmail"></label>
+        <label>Your phone<input type="tel" name="cPhone"></label>
+      </div>
+      <div class="row">
+        <label>Client name<input type="text" name="clName" placeholder="Artist / manager / promoter"></label>
+        <label>Client company (optional)<input type="text" name="clBiz" placeholder="Label, venue, brand"></label>
+      </div>
+      <div class="row">
+        <label>Client email<input type="email" name="clEmail"></label>
+        <label>Client phone<input type="tel" name="clPhone"></label>
+      </div>
+      <label>Agreement date<input type="date" name="agDate"></label>
+    </div>
+  </details>
+
+  <details open>
+    <summary><span><span class="num">2</span>Project &amp; Event</span></summary>
+    <div class="body">
+      <div class="row">
+        <label>Project / event name<input type="text" name="evName" placeholder="Album release show"></label>
+        <label>Artist / talent<input type="text" name="evArtist"></label>
+      </div>
+      <div class="row">
+        <label>Venue<input type="text" name="evVenue"></label>
+        <label>City / address<input type="text" name="evAddr"></label>
+      </div>
+      <div class="row">
+        <label>Event date<input type="date" name="evDate"></label>
+        <label>Call time<input type="time" name="evCall"></label>
+      </div>
+      <div class="row">
+        <label>Hours of coverage<input type="number" name="evHours" min="0" step="0.5" placeholder="4"></label>
+        <label>Overtime rate ($/hr)<input type="number" name="otRate" min="0" step="1" placeholder="150"></label>
+      </div>
+    </div>
+  </details>
+
+  <details open>
+    <summary><span><span class="num">3</span>Services &amp; Deliverables</span></summary>
+    <div class="body">
+      <div class="seg">
+        <label><input type="checkbox" name="svcPhoto" checked> Photo</label>
+        <label><input type="checkbox" name="svcVideo"> Multi-Cam Video</label>
+      </div>
+
+      <div class="sub" id="photoBox">
+        <strong style="font-size:14px">Photo</strong>
+        <div class="row">
+          <label>Photos to deliver<input type="number" name="phCount" min="0" placeholder="50"></label>
+          <label>Count is…<select name="phCountType"><option value="min">a minimum</option><option value="approx">approximate</option><option value="exact">exact</option></select></label>
+        </div>
+        <label>Editing</label>
+        <div class="seg" style="margin-top:-6px">
+          <label><input type="radio" name="phEdit" value="edited" checked> Edited</label>
+          <label><input type="radio" name="phEdit" value="raw"> Unedited</label>
+          <label><input type="radio" name="phEdit" value="both"> Both</label>
+        </div>
+        <div class="row">
+          <label>Sneak peeks (photos)<input type="number" name="phPeek" min="0" placeholder="5"></label>
+          <label>Sneak peeks within (hrs)<input type="number" name="phPeekHrs" min="0" placeholder="48"></label>
+        </div>
+        <label class="inline"><input type="checkbox" name="phRawFiles"> Include RAW files</label>
+      </div>
+
+      <div class="sub hidden" id="videoBox">
+        <strong style="font-size:14px">Multi-Cam Video</strong>
+        <div class="row">
+          <label>Cameras<input type="number" name="vCams" min="1" placeholder="3"></label>
+          <label>Camera operators<input type="number" name="vOps" min="0" placeholder="2"></label>
+        </div>
+        <label class="inline"><input type="checkbox" name="vFullSet"> Full set (entire performance)</label>
+        <div class="row" id="clipRow">
+          <label>Clips to deliver<input type="number" name="vClips" min="0" placeholder="3"></label>
+          <label>Approx. clip length<input type="text" name="vClipLen" placeholder="1 song / 60 sec"></label>
+        </div>
+        <div class="row hidden" id="setRow">
+          <label>Number of sets<input type="number" name="vSets" min="1" placeholder="1"></label>
+          <label>Approx. set length<input type="text" name="vSetLen" placeholder="45 min"></label>
+        </div>
+        <label>Editing</label>
+        <div class="seg" style="margin-top:-6px">
+          <label><input type="radio" name="vEdit" value="edited" checked> Edited</label>
+          <label><input type="radio" name="vEdit" value="raw"> Unedited (raw angles)</label>
+          <label><input type="radio" name="vEdit" value="both"> Both</label>
+        </div>
+        <div class="row">
+          <label>Resolution<select name="vRes"><option>4K</option><option>1080p</option></select></label>
+          <label>Audio source<select name="vAudio">
+            <option value="board">Soundboard feed</option>
+            <option value="multitrack">Client-provided multitrack</option>
+            <option value="camera">On-camera / ambient audio</option>
+            <option value="none">No audio mix</option>
+          </select></label>
+        </div>
+        <label>Vertical social cuts (9:16)<input type="number" name="vSocial" min="0" placeholder="0"></label>
+      </div>
+
+      <div class="row">
+        <label>Final delivery within (days)<input type="number" name="delDays" min="0" placeholder="14"></label>
+        <label>Delivery method<select name="delMethod">
+          <option>Online gallery / download link</option><option>Google Drive / Dropbox</option><option>Frame.io</option><option>Physical drive</option>
+        </select></label>
+      </div>
+      <div class="sub">
+        <strong style="font-size:14px">Client edit requests</strong>
+        <div class="row">
+          <label>Rounds of edits included<input type="number" name="revs" min="0" placeholder="1"></label>
+          <label>Request within (days of delivery)<input type="number" name="revWindow" min="1" placeholder="14"></label>
+        </div>
+        <div class="row">
+          <label>Extra rounds cost<select name="revExtra">
+            <option value="flat">Flat fee per round</option><option value="hourly">Creator's hourly rate</option><option value="none">Not offered</option>
+          </select></label>
+          <label id="revFeeLbl">Fee per extra round ($)<input type="number" name="revFee" min="0" placeholder="75"></label>
+        </div>
+        <p class="hint">A “round” is one combined list of changes sent at once. Re-shoots and new creative direction aren't counted as edits.</p>
+      </div>
+    </div>
+  </details>
+
+  <details open>
+    <summary><span><span class="num">4</span>Payment</span></summary>
+    <div class="body">
+      <div class="seg">
+        <label><input type="radio" name="priceType" value="project" checked> By project (flat price)</label>
+        <label><input type="radio" name="priceType" value="hourly"> Hourly</label>
+      </div>
+      <label id="feeLbl">Total price of services ($)<input type="number" name="fee" min="0" step="1" placeholder="1500"></label>
+      <div class="sub hidden" id="hourlyBox">
+        <div class="row">
+          <label>Hourly rate ($/hr)<input type="number" name="hrRate" min="0" step="1" placeholder="125"></label>
+          <label>Minimum hours billed<input type="number" name="hrMin" min="0" step="0.5" placeholder="2"></label>
+        </div>
+        <div class="row">
+          <label>Estimated hours (shoot + editing)<input type="number" name="hrEst" min="0" step="0.5" placeholder="8"></label>
+          <label>Billing increment<select name="hrInc"><option value="30">30 minutes</option><option value="15">15 minutes</option><option value="60">1 hour</option></select></label>
+        </div>
+        <label class="inline"><input type="checkbox" name="hrEditBilled" checked> Editing / post-production time is billed hourly too</label>
+        <label class="inline"><input type="checkbox" name="hrCap"> Don't go over the estimate without Client's OK</label>
+        <p class="hint">Estimated total: <span class="pill" id="hrTotLbl">$0</span>. The deposit is based on this.</p>
+      </div>
+      <label class="inline"><input type="checkbox" name="depOn" checked> Require a deposit</label>
+      <div class="sub" id="depBox">
+        <label>Deposit: <span class="pill" id="depPctLbl">50%</span> = <span class="pill" id="depAmtLbl">$0</span>
+          <input type="range" name="depPct" min="0" max="100" step="5" value="50"></label>
+        <label>Link to pay deposit<input type="url" name="depLink" placeholder="https://venmo.com/… or Stripe / PayPal / Square link"></label>
+        <label class="inline"><input type="checkbox" name="depNR" checked> Deposit is non-refundable (holds the date)</label>
+        <label class="inline"><input type="checkbox" name="depReq" checked> Date isn't booked until the deposit clears</label>
+      </div>
+      <label>Balance due<select name="balDue">
+        <option value="event">On or before the event date</option>
+        <option value="delivery">Before final files are delivered</option>
+        <option value="net7">Within 7 days after delivery</option>
+        <option value="net14">Within 14 days after delivery</option>
+      </select></label>
+      <div class="row">
+        <label>Late fee (% per month)<input type="number" name="lateFee" min="0" step="0.5" placeholder="5"></label>
+        <label>Rush delivery fee ($)<input type="number" name="rushFee" min="0" placeholder="250"></label>
+      </div>
+      <label>Accepted payment methods<input type="text" name="payMethods" placeholder="Venmo, Zelle, Cash App, card"></label>
+      <label>Travel &amp; expenses<select name="travel">
+        <option value="included">Included in the price</option>
+        <option value="reimbursed">Reimbursed by Client at cost</option>
+        <option value="flat">Flat travel fee (enter below)</option>
+      </select></label>
+      <label id="travelFeeLbl" class="hidden">Travel fee ($)<input type="number" name="travelFee" min="0"></label>
+    </div>
+  </details>
+
+  <details open>
+    <summary><span><span class="num">5</span>Guest List &amp; Media Credentials</span></summary>
+    <div class="body">
+      <label>Media crew needing guest list + credentials<input type="number" name="crewCount" min="0" placeholder="2"></label>
+      <label>Crew names (one per line, optional)<textarea name="crewNames" placeholder="Jane Doe — Photo&#10;Sam Lee — Video"></textarea></label>
+      <label>Access required</label>
+      <div class="seg" style="margin-top:-6px">
+        <label><input type="checkbox" name="acc" value="Photo pit"> Photo pit</label>
+        <label><input type="checkbox" name="acc" value="Side stage / on stage"> Stage</label>
+        <label><input type="checkbox" name="acc" value="Backstage / green room"> Backstage</label>
+        <label><input type="checkbox" name="acc" value="FOH / mix position"> FOH</label>
+        <label><input type="checkbox" name="acc" value="All access"> All access</label>
+      </div>
+      <label class="inline"><input type="checkbox" name="noSongLimit"> No "first 3 songs" restriction</label>
+      <label>Day-of contact for credentials<input type="text" name="credContact" placeholder="Name + phone of tour manager / promoter"></label>
+      <label class="inline"><input type="checkbox" name="parking"> Client provides parking / load-in access</label>
+      <label class="inline"><input type="checkbox" name="meals"> Client provides meals / water for crew</label>
+    </div>
+  </details>
+
+  <details open>
+    <summary><span><span class="num">6</span>Ownership &amp; Usage Rights</span></summary>
+    <div class="body">
+      <div class="seg">
+        <label><input type="radio" name="rights" value="license" checked> License (Creator owns)</label>
+        <label><input type="radio" name="rights" value="wfh"> Work for hire (Client owns)</label>
+      </div>
+      <p class="hint" id="wfhHint">Client owns copyright once paid in full. Includes a backup assignment clause in case a deliverable doesn't legally qualify as "work made for hire."</p>
+      <div class="warn" id="caWarn">Heads up for California: a work-for-hire clause with a freelancer can be read as making them an employee under state law. If either party is in CA, consider the License option, or have a lawyer review.</div>
+      <div class="sub hidden" id="licBox">
+        <label>License scope<select name="licScope">
+          <option value="promo">Promotional (social, press, website, streaming)</option>
+          <option value="commercial">Commercial (ads, merch, paid placements)</option>
+          <option value="personal">Personal / non-commercial only</option>
+        </select></label>
+        <div class="row">
+          <label>Exclusivity<select name="licExcl"><option value="non">Non-exclusive</option><option value="excl">Exclusive</option></select></label>
+          <label>Term<select name="licTerm"><option value="perpetual">Perpetual</option><option value="1">1 year</option><option value="2">2 years</option><option value="5">5 years</option></select></label>
+        </div>
+      </div>
+      <label class="inline"><input type="checkbox" name="portfolio" checked> Creator may use work in portfolio &amp; self-promo</label>
+      <label class="inline"><input type="checkbox" name="credit" checked> Credit required when posted</label>
+      <label id="creditLbl">Credit line / handle<input type="text" name="creditLine" placeholder="📸 @yourhandle"></label>
+      <label class="inline"><input type="checkbox" name="noAI" checked> No AI training or AI alteration without consent</label>
+    </div>
+  </details>
+
+  <details>
+    <summary><span><span class="num">7</span>Policies</span></summary>
+    <div class="body">
+      <div class="row">
+        <label>Cancellation notice (days)<input type="number" name="cancelDays" min="0" placeholder="14"></label>
+        <label>Files archived for (days)<input type="number" name="archiveDays" min="0" placeholder="90"></label>
+      </div>
+      <label class="inline"><input type="checkbox" name="reschedule" checked> One free reschedule (deposit transfers)</label>
+      <label class="inline"><input type="checkbox" name="releases" checked> Client handles talent / venue releases &amp; music licensing</label>
+      <label>Governing state<input type="text" name="govState" placeholder="Texas"></label>
+      <label>Additional terms / notes<textarea name="notes" placeholder="Anything else specific to this job"></textarea></label>
+    </div>
+  </details>
+</form>
+
+<main id="previewWrap">
+  <div class="toolbar">
+    <button type="button" class="primary" id="signBtn">Send for e-signature</button>
+    <button type="button" id="pdfBtn">Download PDF</button>
+    <button type="button" id="printBtn">Print</button>
+    <button type="button" id="copyBtn">Copy text</button>
+    <button type="button" id="resetBtn">Clear form</button>
+    <span class="status" id="status"></span>
+  </div>
+  <article class="paper" id="doc"></article>
+</main>
+</div>
+<button type="button" class="primary mobile-jump" id="jumpBtn">View agreement ↓</button>
+
+<dialog id="signDlg">
+  <form method="dialog" id="signForm">
+    <h2>Send for e-signature</h2>
+    <p class="hint" style="margin:0 0 12px">Both people get an email from OpenSign with a link to sign. Each gets a signed copy when it's done.</p>
+    <div class="dlg-grid">
+      <label>Creator (signs first)<input type="text" id="sCName" required></label>
+      <label>Creator email<input type="email" id="sCEmail" required></label>
+      <label>Client<input type="text" id="sClName" required></label>
+      <label>Client email<input type="email" id="sClEmail" required></label>
+    </div>
+    <label class="inline" style="margin-top:10px"><input type="checkbox" id="sOrder" checked> Creator signs first, then it goes to the client</label>
+    <label style="margin-top:10px">Access code<input type="password" id="sCode" required autocomplete="off" placeholder="Ask Thomas"></label>
+    <p class="dlg-msg" id="sMsg" role="status"></p>
+    <div class="dlg-actions">
+      <button type="button" id="sCancel">Cancel</button>
+      <button type="submit" class="primary" id="sGo">Send</button>
+    </div>
+  </form>
+</dialog>
+
+<script>
+(function(){
+// ---- Setup: paste your Cloudflare Worker URL here after deploying opensign-worker/ ----
+const CONFIG = {
+  signEndpoint: '', // e.g. 'https://tbw-esign.<your-subdomain>.workers.dev'
+  pdfLib: 'https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js'
+};
+const f = document.getElementById('f');
+const doc = document.getElementById('doc');
+const KEY = 'tbw-wfh-generator-v1';
+const $ = s => document.querySelector(s);
+
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function blank(v, ph){ v = (v ?? '').toString().trim(); return v ? esc(v) : `<span class="blank">${esc(ph||'________')}</span>`; }
+const money = n => '$' + (Number(n)||0).toLocaleString('en-US',{minimumFractionDigits: (n%1? 2:0), maximumFractionDigits:2});
+function fmtDate(d){ if(!d) return ''; const [y,m,dd]=d.split('-').map(Number); return new Date(y,m-1,dd).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'}); }
+function fmtTime(t){ if(!t) return ''; const [h,m]=t.split(':').map(Number); const ap=h>=12?'PM':'AM'; return `${(h%12)||12}:${String(m).padStart(2,'0')} ${ap}`; }
+function plural(n,w){ n=Number(n); return `${n} ${w}${n===1?'':'s'}`; }
+
+function read(){
+  const d = {};
+  for (const el of f.elements){
+    if(!el.name) continue;
+    if(el.type==='checkbox'){
+      if(el.name==='acc'){ (d.acc ||= []); if(el.checked) d.acc.push(el.value); }
+      else d[el.name]=el.checked;
+    } else if(el.type==='radio'){ if(el.checked) d[el.name]=el.value; }
+    else d[el.name]=el.value;
+  }
+  return d;
+}
+function write(d){
+  for (const el of f.elements){
+    if(!el.name || !(el.name in d)) continue;
+    if(el.type==='checkbox'){ el.checked = el.name==='acc' ? (d.acc||[]).includes(el.value) : !!d[el.name]; }
+    else if(el.type==='radio'){ el.checked = d[el.name]===el.value; }
+    else el.value = d[el.name];
+  }
+}
+
+function estFee(d){
+  const rate = Number(d.hrRate)||0, est = Math.max(Number(d.hrEst)||0, Number(d.hrMin)||0);
+  return Math.round(rate*est*100)/100;
+}
+function totalFee(d){ return d.priceType==='hourly' ? estFee(d) : (Number(d.fee)||0); }
+
+function toggles(d){
+  $('#photoBox').classList.toggle('hidden', !d.svcPhoto);
+  $('#videoBox').classList.toggle('hidden', !d.svcVideo);
+  $('#clipRow').classList.toggle('hidden', d.vFullSet);
+  $('#setRow').classList.toggle('hidden', !d.vFullSet);
+  $('#depBox').classList.toggle('hidden', !d.depOn);
+  $('#travelFeeLbl').classList.toggle('hidden', d.travel!=='flat');
+  $('#licBox').classList.toggle('hidden', d.rights!=='license');
+  $('#wfhHint').classList.toggle('hidden', d.rights!=='wfh');
+  $('#caWarn').classList.toggle('hidden', d.rights!=='wfh');
+  $('#creditLbl').classList.toggle('hidden', !d.credit);
+  $('#revFeeLbl').classList.toggle('hidden', d.revExtra!=='flat');
+  const hourly = d.priceType==='hourly';
+  $('#feeLbl').classList.toggle('hidden', hourly);
+  $('#hourlyBox').classList.toggle('hidden', !hourly);
+  $('#hrTotLbl').textContent = money(estFee(d));
+  const fee = totalFee(d), pct = Number(d.depPct)||0;
+  $('#depPctLbl').textContent = pct+'%';
+  $('#depAmtLbl').textContent = money(Math.round(fee*pct)/100);
+}
+
+function editText(v, kind){
+  if(kind==='photo'){
+    return {edited:'professionally edited (culled, color-corrected and retouched in Creator\'s style)',
+            raw:'unedited (straight out of camera, lightly culled for focus and exposure)',
+            both:'both edited (color-corrected, in Creator\'s style) and unedited versions'}[v];
+  }
+  return {edited:'edited: angles synced and cut together, color-graded, with audio mixed and synced',
+          raw:'unedited: raw, unsynced camera angle files and audio as recorded',
+          both:'both an edited multi-cam cut (synced, color-graded, audio mixed) and the raw camera angle files'}[v];
+}
+
+function render(){
+  const d = read(); toggles(d);
+  const creator = d.cBiz ? `${blank(d.cName,'Creator Name')}, doing business as ${esc(d.cBiz)}` : blank(d.cName,'Creator Name');
+  const client = d.clBiz ? `${blank(d.clName,'Client Name')} on behalf of ${esc(d.clBiz)}` : blank(d.clName,'Client Name');
+  const svc = [d.svcPhoto&&'photography', d.svcVideo&&'multi-camera video production'].filter(Boolean);
+  const svcTxt = svc.length ? svc.join(' and ') : '<span class="blank">select a service</span>';
+  const hourly = d.priceType==='hourly';
+  const fee = totalFee(d), pct = d.depOn ? Number(d.depPct)||0 : 0;
+  const dep = Math.round(fee*pct)/100, bal = Math.round((fee-dep)*100)/100;
+  let n = 0; const H = t => `<h3>${++n}. ${t}</h3>`;
+  let h = '';
+
+  h += `<h2>Creative Services Agreement</h2>`;
+  h += `<p class="subtitle">${d.rights==='wfh' ? 'Work Made for Hire' : 'Services &amp; Usage License'} · ${svc.length? svc.map(s=>s[0].toUpperCase()+s.slice(1)).join(' + ') : 'Creative Services'}</p>`;
+  h += `<p>This Agreement is made on ${blank(fmtDate(d.agDate),'Date')} between ${creator} (“<b>Creator</b>”) and ${client} (“<b>Client</b>”). Creator agrees to provide ${svcTxt} services for the project described below, and Client agrees to the terms of this Agreement.</p>`;
+
+  h += H('Project Details');
+  h += `<table>
+    <tr><td>Project / Event</td><td>${blank(d.evName,'Event name')}</td></tr>
+    ${d.evArtist? `<tr><td>Artist / Talent</td><td>${esc(d.evArtist)}</td></tr>`:''}
+    <tr><td>Venue</td><td>${blank(d.evVenue,'Venue')}${d.evAddr? ', '+esc(d.evAddr):''}</td></tr>
+    <tr><td>Date</td><td>${blank(fmtDate(d.evDate),'Event date')}</td></tr>
+    <tr><td>Call time</td><td>${blank(fmtTime(d.evCall),'Call time')}</td></tr>
+    <tr><td>Coverage</td><td>${d.evHours? plural(d.evHours,'hour'): blank('','__ hours')}</td></tr>
+  </table>`;
+  h += hourly
+    ? `<p>Coverage beyond the hours above is billed at the hourly rate in Section 3, only when requested or approved by Client on site.`
+    : `<p>Coverage beyond the hours above will be billed at ${d.otRate? money(d.otRate)+' per hour' : blank('','$___ per hour')}, in 30-minute increments,`;
+  h += ` only when requested or approved by Client on site. Delays caused by Client, the venue or the performers (late set times, curfews, technical issues) do not extend coverage unless overtime is approved.</p>`;
+
+  h += H('Services &amp; Deliverables');
+  if(d.svcPhoto){
+    const cnt = d.phCount ? {min:`a minimum of ${plural(d.phCount,'photo')}`, approx:`approximately ${plural(d.phCount,'photo')}`, exact:`${plural(d.phCount,'photo')}`}[d.phCountType] : blank('','___ photos');
+    h += `<p><b>Photography.</b> Creator will deliver ${cnt}, ${editText(d.phEdit,'photo')}, as high-resolution JPEG files${d.phRawFiles? ', plus the original RAW files':''}.${d.phPeek? ` Creator will deliver ${plural(d.phPeek,'sneak-peek image')} within ${d.phPeekHrs||48} hours of the event.`:''} Final image selection is at Creator's professional discretion.${d.phRawFiles? '':' RAW files are not included.'}</p>`;
+  }
+  if(d.svcVideo){
+    const cams = d.vCams ? `${plural(d.vCams,'camera')}${d.vOps? ` with ${plural(d.vOps,'operator')}`:''}` : blank('','___ cameras');
+    const what = d.vFullSet
+      ? `the full performance (${d.vSets? plural(d.vSets,'set') : '1 set'}${d.vSetLen? `, approximately ${esc(d.vSetLen)} each`:''})`
+      : (d.vClips ? `${plural(d.vClips,'clip')}${d.vClipLen? ` of approximately ${esc(d.vClipLen)} each`:''}` : blank('','___ clips'));
+    const audio = {board:'Audio will be taken from a soundboard feed, which Client will arrange with the venue’s audio engineer.', multitrack:'Client will provide multitrack audio within 7 days of the event; the edit timeline begins once audio is received.', camera:'Audio will be captured from on-camera and ambient microphones; studio-quality sound is not guaranteed.', none:'Audio mixing is not included.'}[d.vAudio];
+    h += `<p><b>Multi-camera video.</b> Creator will film with ${cams} and deliver ${what}, ${editText(d.vEdit,'video')}, in ${esc(d.vRes)} resolution.${Number(d.vSocial)? ` Creator will also deliver ${plural(d.vSocial,'vertical (9:16) social cut')}.`:''} ${audio}</p>`;
+  }
+  if(!d.svcPhoto && !d.svcVideo) h += `<p><span class="blank">Select Photo and/or Multi-Cam Video.</span></p>`;
+  h += `<p><b>Delivery.</b> Final files will be delivered via ${esc(d.delMethod)} within ${d.delDays? plural(d.delDays,'day') : blank('','___ days')} of the event${d.balDue==='delivery'?', once the balance is paid':''}.${d.rushFee? ` Rush delivery is available for an additional ${money(d.rushFee)}.`:''}</p>`;
+  {
+    const revs = Number(d.revs)||0, win = Number(d.revWindow)||14;
+    const extra = {flat: d.revFee? `${money(d.revFee)} per round` : blank('','$___ per round'),
+                   hourly: hourly && d.hrRate? `Creator’s hourly rate (${money(d.hrRate)}/hour)` : 'Creator’s hourly rate', none: ''}[d.revExtra];
+    h += `<p><b>Edit requests.</b> ${revs
+      ? `The price includes ${plural(revs,'round')} of edits. A round is one combined list of changes, sent in writing within ${plural(win,'day')} of delivery. Requests sent after that window, or after the included rounds are used, are treated as additional rounds.`
+      : 'The price does not include edit requests after delivery.'} ${d.revExtra==='none'
+      ? 'Additional rounds are not offered.'
+      : `Additional rounds are billed at ${extra}.`} Edits cover adjustments to the delivered work (color, crop, trims, swapping selects); they do not include re-shoots, new concepts or a different editing style. Creator’s editing style is part of the service and is not grounds for a refund.</p>`;
+  }
+
+  h += H('Price &amp; Payment');
+  h += `<table>
+    ${hourly ? `<tr><td>Pricing</td><td>Hourly</td></tr>
+    <tr><td>Hourly rate</td><td>${d.hrRate? money(d.hrRate)+' / hour' : blank('','$___ / hour')}</td></tr>
+    ${d.hrMin? `<tr><td>Minimum billed</td><td>${plural(d.hrMin,'hour')}</td></tr>`:''}
+    <tr><td>Estimated hours</td><td>${d.hrEst? plural(d.hrEst,'hour') : blank('','___ hours')}</td></tr>
+    <tr><td>Estimated total</td><td>${fee? money(fee): blank('','$_____')}</td></tr>`
+    : `<tr><td>Pricing</td><td>By project (flat price)</td></tr>
+    <tr><td>Total price of services</td><td>${fee? money(fee): blank('','$_____')}</td></tr>`}
+    ${d.depOn? `<tr><td>Deposit (${pct}%)</td><td>${fee? money(dep): blank('','$_____')}${d.depNR? ' — non-refundable':''}</td></tr>
+    <tr><td>Pay deposit at</td><td>${d.depLink? `<a href="${esc(d.depLink)}">${esc(d.depLink)}</a>` : blank('','payment link')}</td></tr>`:''}
+    ${d.travel==='flat'? `<tr><td>Travel fee</td><td>${d.travelFee? money(d.travelFee): blank('','$___')}</td></tr>`:''}
+    <tr class="total"><td>${hourly? 'Estimated balance due' : 'Balance due'}</td><td>${fee? money(bal + (d.travel==='flat'? Number(d.travelFee)||0 : 0)): blank('','$_____')}</td></tr>
+  </table>`;
+  if(hourly){
+    const inc = {15:'15-minute', 30:'30-minute', 60:'one-hour'}[d.hrInc] || '30-minute';
+    h += `<p>Creator bills by the hour, in ${inc} increments${d.hrMin? `, with a minimum of ${plural(d.hrMin,'hour')}`:''}. Billable time includes on-site coverage${d.hrEditBilled? ', editing and post-production':''}. The estimate above is a good-faith estimate, not a fixed price; Creator will send a final invoice listing actual hours, minus the deposit.${d.hrCap? ' Creator will not bill beyond the estimated hours without Client’s written approval (email or text is fine).':''}</p>`;
+  }
+  const balTxt = {event:'on or before the event date', delivery:'before final files are delivered', net7:'within 7 days after delivery', net14:'within 14 days after delivery'}[d.balDue];
+  h += `<p>${d.depOn? `${d.depReq? 'The event date is reserved only once the deposit is received. ':''}${d.depNR? 'The deposit is non-refundable because it reserves Creator’s time and turns away other work. ':''}`:''}The balance is due ${balTxt}.${d.payMethods? ` Accepted payment methods: ${esc(d.payMethods)}.`:''}${d.lateFee? ` Late balances accrue a fee of ${esc(d.lateFee)}% per month.`:''} Creator may hold delivery of final files until payment is complete.</p>`;
+  h += `<p>${{included:'Travel and ordinary expenses are included in the price.', reimbursed:'Client will reimburse reasonable, pre-approved travel and expenses (mileage, parking, lodging) at cost, with receipts, together with the balance.', flat:'A flat travel fee applies as listed above.'}[d.travel]}</p>`;
+
+  h += H('Guest List &amp; Media Credentials');
+  const crewN = Number(d.crewCount)||0;
+  const names = (d.crewNames||'').split('\n').map(s=>s.trim()).filter(Boolean);
+  h += `<p>Client will place ${crewN? plural(crewN,'member')+' of Creator’s media crew' : blank('','___ crew members')} on the guest list and arrange media credentials for them${d.acc&&d.acc.length? `, with access to: ${d.acc.map(esc).join(', ')}`:''}.${d.noSongLimit? ' Crew will not be limited to the “first three songs” or similar shooting restrictions.':''}</p>`;
+  if(names.length) h += `<ul>${names.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+  h += `<p>Day-of credential contact: ${blank(d.credContact,'Name + phone')}. ${d.parking? 'Client will provide parking and load-in access for crew and equipment. ':''}${d.meals? 'Client will provide meals and water for crew during coverage. ':''}If credentials or agreed access are not provided, Creator is not responsible for missed coverage, and the full price remains due.</p>`;
+
+  h += H('Ownership &amp; Usage');
+  if(d.rights==='wfh'){
+    h += `<p>Upon Creator’s receipt of <b>payment in full</b>, the final delivered work (the “Deliverables”) is a “work made for hire” as defined by the U.S. Copyright Act (17 U.S.C. § 101), and Client owns all copyright in it. To the extent any Deliverable does not qualify as a work made for hire, Creator assigns to Client all right, title and interest in that Deliverable, effective upon payment in full. Until payment in full is received, Creator retains all rights and Client has no license to use the work.</p>`;
+    h += `<p>Outtakes, unused footage and files not delivered remain Creator’s property${d.svcPhoto&&!d.phRawFiles?', including RAW files':''}.</p>`;
+  } else {
+    const scope = {promo:'promotional purposes, including social media, press, websites, and streaming platforms', commercial:'commercial and promotional purposes, including advertising, merchandise, and paid placements', personal:'personal, non-commercial purposes only'}[d.licScope];
+    const term = d.licTerm==='perpetual' ? 'in perpetuity' : `for ${plural(d.licTerm,'year')} from delivery`;
+    h += `<p>Creator owns the copyright in all work created under this Agreement. Upon payment in full, Creator grants Client a ${d.licExcl==='excl'?'exclusive':'non-exclusive'}, non-transferable license to use the Deliverables for ${scope}, ${term}. Any use beyond this scope (including resale, sublicensing, or use by third-party brands or sponsors) requires Creator’s written permission and may require an additional fee.</p>`;
+  }
+  if(d.portfolio) h += `<p>Creator may use the work in Creator’s portfolio, website, social media, and award or contest submissions${d.rights==='wfh'? ' (Client grants Creator this license back)':''}.</p>`;
+  if(d.credit) h += `<p>Client will credit Creator when posting the work${d.creditLine? `, as: <b>${esc(d.creditLine)}</b>`:''}, where the platform allows.</p>`;
+  if(d.noAI) h += `<p>Neither party will use the work to train artificial-intelligence models, or alter it with generative AI in a way that misrepresents the original, without the other party’s written consent.</p>`;
+  if(d.releases) h += `<p>Client is responsible for obtaining any releases from performers, venues and other people or property shown, and for any music licensing needed to publish audio or video.</p>`;
+
+  h += H('Cancellation &amp; Rescheduling');
+  const cd = Number(d.cancelDays)||14;
+  h += `<p>Client may cancel with written notice at least ${plural(cd,'day')} before the event${d.depOn&&d.depNR? '; the deposit is kept by Creator':''}. Cancellations with less notice are owed 100% of the price.${d.reschedule? ' Client may reschedule once at no charge, subject to Creator’s availability, and the deposit applies to the new date.':''} If Creator cannot perform due to illness, emergency or events beyond Creator’s control, Creator will try to send a qualified replacement; if none is available, Creator will refund all payments received, and that refund is Client’s only remedy.</p>`;
+
+  h += H('General Terms');
+  h += `<ul>
+    <li><b>Independent contractor.</b> Creator is an independent contractor, not an employee, and controls the methods and equipment used.</li>
+    <li><b>File retention.</b> Creator will keep backups of the Deliverables for ${d.archiveDays? plural(d.archiveDays,'day'):'90 days'} after delivery. Client is responsible for keeping their own copies after that.</li>
+    <li><b>Limitation of liability.</b> Creator’s total liability under this Agreement is limited to the amount Client has paid. Creator is not liable for coverage lost due to venue restrictions, equipment failure despite reasonable backups, or conditions outside Creator’s control.</li>
+    <li><b>Safety.</b> Creator may stop working if conditions on site are unsafe for crew or equipment.</li>
+    <li><b>Entire agreement.</b> This is the full agreement between the parties. Changes must be in writing (email is fine) and agreed by both.</li>
+    <li><b>Governing law.</b> This Agreement is governed by the laws of the State of ${blank(d.govState,'State')}.</li>
+  </ul>`;
+  if((d.notes||'').trim()){ h += H('Additional Terms'); h += `<p>${esc(d.notes).replace(/\n/g,'<br>')}</p>`; }
+
+  h += `<div class="sig">
+    <div data-signer="creator"><div class="line"></div><small>Creator: ${d.cName? esc(d.cName):'________'}${d.cBiz? ' · '+esc(d.cBiz):''}</small><small class="date">Date: ____________</small>${d.cEmail||d.cPhone? `<small>${esc([d.cEmail,d.cPhone].filter(Boolean).join(' · '))}</small>`:''}</div>
+    <div data-signer="client"><div class="line"></div><small>Client: ${d.clName? esc(d.clName):'________'}${d.clBiz? ' · '+esc(d.clBiz):''}</small><small class="date">Date: ____________</small>${d.clEmail||d.clPhone? `<small>${esc([d.clEmail,d.clPhone].filter(Boolean).join(' · '))}</small>`:''}</div>
+  </div>`;
+  h += `<p class="disclaimer">This template is a starting point and not legal advice. Laws vary by state and country; for high-value jobs or anything unusual, have a lawyer review it.</p>`;
+
+  doc.innerHTML = h;
+  try{ localStorage.setItem(KEY, JSON.stringify(d)); $('#status').textContent='Draft saved in this browser'; }catch(e){}
+}
+
+// init
+let saved = null;
+try{ saved = JSON.parse(localStorage.getItem(KEY)||'null'); }catch(e){}
+if(saved) write(saved);
+if(!f.agDate.value) f.agDate.value = new Date().toISOString().slice(0,10);
+f.addEventListener('input', render);
+f.addEventListener('change', render);
+render();
+
+$('#printBtn').onclick = () => window.print();
+$('#copyBtn').onclick = async () => {
+  try{ await navigator.clipboard.writeText(doc.innerText); $('#status').textContent='Copied to clipboard'; }
+  catch(e){ $('#status').textContent='Copy blocked by browser; select the text and copy it manually'; }
+};
+$('#resetBtn').onclick = () => {
+  if(!confirm('Clear every field?')) return;
+  try{ localStorage.removeItem(KEY); }catch(e){}
+  f.reset(); f.agDate.value = new Date().toISOString().slice(0,10); render();
+};
+$('#jumpBtn').onclick = () => document.getElementById('previewWrap').scrollIntoView({behavior:'smooth'});
+
+// ---------- PDF ----------
+const PT = 0.75;          // CSS px -> PDF points (96dpi -> 72dpi)
+const MARGIN = 43.2;      // 0.6in page margin, in points
+function loadPdfLib(){
+  if(window.html2pdf) return Promise.resolve();
+  return new Promise((res,rej)=>{
+    const s=document.createElement('script'); s.src=CONFIG.pdfLib;
+    s.onload=res; s.onerror=()=>rej(new Error('Could not load the PDF tool. Check your connection and try again.'));
+    document.head.appendChild(s);
+  });
+}
+function fileName(){
+  const d=read(); const part=[d.evName||'Agreement', d.clName].filter(Boolean).join(' - ');
+  return (part.replace(/[^\w\- ]+/g,'').trim()||'Agreement') + '.pdf';
+}
+// Renders the agreement to a letter-size PDF. The signature block always starts a new
+// (last) page so signature/date fields can be placed at measured coordinates.
+async function buildPdf(){
+  await loadPdfLib();
+  render();
+  const clone = doc.cloneNode(true);
+  clone.removeAttribute('id'); clone.classList.add('pdf');
+  const host = document.createElement('div');
+  host.style.cssText = 'position:fixed;left:-10000px;top:0;background:#fff';
+  host.appendChild(clone); document.body.appendChild(host);
+  try{
+    const sig = clone.querySelector('.sig'), sigTop = sig.getBoundingClientRect().top;
+    const left0 = clone.getBoundingClientRect().left;
+    const box = (el, dx=0) => { const r=el.getBoundingClientRect();
+      return { x: +(MARGIN + (r.left-left0+dx)*PT).toFixed(1), y: +(MARGIN + (r.top-sigTop)*PT).toFixed(1),
+               w: +((r.width-dx)*PT).toFixed(1), h: +(r.height*PT).toFixed(1) }; };
+    const fields = {};
+    for(const who of ['creator','client']){
+      const el = sig.querySelector(`[data-signer="${who}"]`);
+      const line = box(el.querySelector('.line'));
+      const date = box(el.querySelector('.date'), 34);   // skip the "Date:" label
+      fields[who] = { signature: {...line, y: Math.max(MARGIN, line.y-4), h: line.h+4}, date: {...date, w: 110} };
+    }
+    const worker = html2pdf().set({
+      margin: [MARGIN,MARGIN,MARGIN,MARGIN],
+      filename: fileName(),
+      image: {type:'jpeg', quality:0.95},
+      html2canvas: {scale:2, backgroundColor:'#ffffff'},
+      jsPDF: {unit:'pt', format:'letter', orientation:'portrait'},
+      pagebreak: {mode:['css','legacy'], before:'.sig', avoid:['tr','li','h3']}
+    }).from(clone).toPdf();
+    const pdf = await worker.get('pdf');
+    const page = pdf.internal.getNumberOfPages();
+    return { pdf, page, fields, pageSize: {w:612, h:792, unit:'pt'} };
+  } finally { host.remove(); }
+}
+$('#pdfBtn').onclick = async () => {
+  const b=$('#pdfBtn'); b.disabled=true; $('#status').textContent='Building PDF…';
+  try{ const {pdf}=await buildPdf(); pdf.save(fileName()); $('#status').textContent='PDF downloaded'; }
+  catch(e){ $('#status').textContent=e.message; }
+  finally{ b.disabled=false; }
+};
+
+// ---------- E-signature ----------
+const dlg = $('#signDlg'), msg = $('#sMsg');
+function say(t, cls=''){ msg.textContent=t; msg.className='dlg-msg '+cls; }
+$('#signBtn').onclick = () => {
+  const d=read();
+  $('#sCName').value=d.cName||''; $('#sCEmail').value=d.cEmail||'';
+  $('#sClName').value=d.clName||''; $('#sClEmail').value=d.clEmail||'';
+  try{ $('#sCode').value = sessionStorage.getItem(KEY+'-code')||''; }catch(e){}
+  say(CONFIG.signEndpoint? '' : 'E-signing isn’t set up on this page yet. Use Download PDF for now.', CONFIG.signEndpoint?'':'err');
+  $('#sGo').disabled=false;
+  dlg.showModal();
+};
+$('#sCancel').onclick = () => dlg.close();
+$('#signForm').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  if(!CONFIG.signEndpoint){ say('E-signing isn’t set up on this page yet.','err'); return; }
+  const go=$('#sGo'); go.disabled=true;
+  try{
+    const code=$('#sCode').value.trim();
+    try{ sessionStorage.setItem(KEY+'-code', code); }catch(_){}
+    say('Building PDF…');
+    const {pdf, page, fields, pageSize} = await buildPdf();
+    const file = pdf.output('datauristring').split(',')[1];
+    const d = read();
+    const body = {
+      title: fileName().replace(/\.pdf$/,''),
+      note: `Please review and sign: ${d.evName||'Creative Services Agreement'}`,
+      sendInOrder: $('#sOrder').checked,
+      file, page, pageSize,
+      signers: [
+        {role:'Creator', name:$('#sCName').value.trim(), email:$('#sCEmail').value.trim(), fields: fields.creator},
+        {role:'Client',  name:$('#sClName').value.trim(), email:$('#sClEmail').value.trim(), fields: fields.client}
+      ]
+    };
+    say('Sending to OpenSign…');
+    const r = await fetch(CONFIG.signEndpoint, {method:'POST', headers:{'Content-Type':'application/json','X-Access-Code':code}, body: JSON.stringify(body)});
+    const out = await r.json().catch(()=>({}));
+    if(!r.ok) throw new Error(out.error || `Send failed (${r.status})`);
+    say(`Sent. ${body.sendInOrder? body.signers[0].email+' signs first, then '+body.signers[1].email : 'Both signers'} will get an email from OpenSign.`, 'ok');
+  }catch(err){ say(err.message,'err'); go.disabled=false; }
+});
+})();
+</script>
+</body>
+</html>

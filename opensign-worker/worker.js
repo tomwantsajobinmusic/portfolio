@@ -51,10 +51,17 @@ export default {
     }
     if (!res.ok) {
       console.log('OpenSign error', res.status, JSON.stringify(out).slice(0, 500));
-      return reply(502, { error: `OpenSign rejected the document (${res.status}). ${out.error || out.message || ''}`.trim() });
+      // OpenSign answers a bad or expired token with 405, not 401.
+      if (res.status === 405 || res.status === 401) {
+        return reply(502, { error: 'OpenSign didn’t accept this site’s API token. The page owner needs to update it.' });
+      }
+      return reply(502, { error: `OpenSign couldn’t create the document (${res.status}). ${out.error || out.message || ''}`.trim() });
     }
     // Return only what the page needs: never echo the token or the raw upstream response.
-    return reply(200, { ok: true, documentId: out.objectId || out.documentId || null });
+    const links = (Array.isArray(out.signurl) ? out.signurl : [])
+      .filter(l => l && typeof l.url === 'string' && /^https:\/\//.test(l.url))
+      .map(l => ({ email: String(l.email || ''), url: l.url }));
+    return reply(200, { ok: true, documentId: out.objectId || null, links });
   },
 };
 
@@ -74,20 +81,19 @@ function validate(b) {
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
-// Maps the page's request to OpenSign's create-document body.
-// The page sends, per signer, boxes in PDF points measured from the TOP-LEFT of the
-// signature page (US Letter 612 × 792 pt): { x, y, w, h }.
-// TODO(verify against the v1.1 docs): endpoint name, field names, and the coordinate
-// units/origin OpenSign expects for widgets. Adjust only this function.
+// Maps the page's request to OpenSign's v1.1 create-document body
+// (see OPENSIGN-API.md). The page sends, per signer, boxes in PDF points measured
+// from the TOP-LEFT of the signature page (US Letter 612 × 792 pt): { x, y, w, h }.
+// That is the same origin and units OpenSign uses for widgets.
 // ─────────────────────────────────────────────────────────────────────────────
 function toOpenSign(b) {
-  const widget = (type, box) => ({ type, page: b.page, x: box.x, y: box.y, w: box.w, h: box.h });
+  const widget = (type, box, options) => ({ type, page: b.page, x: box.x, y: box.y, w: box.w, h: box.h,
+    ...(options ? { options } : {}) });
   return {
     file: b.file,
     title: String(b.title || 'Creative Services Agreement').slice(0, 120),
     note: String(b.note || '').slice(0, 500),
-    // The user guide lists "Time To Complete (Days)" as required. The API field name is unconfirmed.
-    timeToCompleteDays: 15,
+    timeToCompleteDays: 15,   // link expiry
     send_email: true,
     sendInOrder: !!b.sendInOrder,
     signers: b.signers.map(s => ({
@@ -96,7 +102,8 @@ function toOpenSign(b) {
       email: String(s.email).trim(),
       widgets: [
         widget('signature', s.fields.signature),
-        ...(s.fields.date ? [widget('date', s.fields.date)] : []),
+        // Filled in automatically with the day each person signs.
+        ...(s.fields.date ? [widget('date', s.fields.date, { signing_date: true, format: 'mm/dd/yyyy' })] : []),
       ],
     })),
   };

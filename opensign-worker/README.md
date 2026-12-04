@@ -35,9 +35,19 @@ send documents through your OpenSign account, even if they find the page.
 In `agreement-generator.html`, set `CONFIG.signEndpoint` to that URL, then
 commit the page to your GitHub Pages repo.
 
+## What it sends
+The Worker turns the page's request into OpenSign's v1.1 `createdocument` call
+(full spec in `OPENSIGN-API.md`). Each signer gets a signature box on the signature
+line and a date box that fills in automatically with the day they sign. After
+sending, the page shows each person's signing link with a copy button.
+
+If OpenSign rejects the token (it answers 405 for that), the page says the
+token needs updating, so check `OPENSIGN_API_TOKEN` first.
+
 ## 4. Go live
 Once a sandbox test signs correctly, change `OPENSIGN_BASE_URL` in
-`wrangler.toml` to production, put the production token in with
+`wrangler.toml` to production (`https://app.opensignlabs.com/api/v1.1`, or
+`https://eu-app.opensignlabs.com/api/v1.1` for an EU account), put the production token in with
 `npx wrangler secret put OPENSIGN_API_TOKEN`, and run `npx wrangler deploy` again.
 
 ## Testing locally

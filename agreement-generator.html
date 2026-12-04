@@ -82,6 +82,10 @@ dialog h2{margin:0 0 6px;font-size:19px}
 .dlg-msg{font-size:13px;margin:10px 0 0;min-height:1em;word-break:break-word}
 .dlg-msg.err{color:#c2410c}
 .dlg-msg.ok{color:#15803d}
+.sign-links{margin-top:8px;color:var(--ink)}
+.sign-links p{margin:0 0 4px}
+.sign-links div{display:flex;align-items:center;gap:8px;margin:4px 0}
+.sign-links button{padding:3px 8px;font-size:12px}
 /* PDF export: fixed letter-width page, no screen chrome */
 .paper.pdf{box-shadow:none;border-radius:0;padding:0;width:701px;max-width:none;font-size:13.5px}
 .paper.pdf .blank{background:none;color:#000}
@@ -666,6 +670,21 @@ $('#pdfBtn').onclick = async () => {
 // ---------- E-signature ----------
 const dlg = $('#signDlg'), msg = $('#sMsg');
 function say(t, cls=''){ msg.textContent=t; msg.className='dlg-msg '+cls; }
+// Lists each signer's direct signing link under the message, in case an email gets lost.
+function showLinks(links){
+  if(!Array.isArray(links) || !links.length) return;
+  const list=document.createElement('div'); list.className='sign-links';
+  const p=document.createElement('p'); p.textContent='Signing links (also emailed):'; list.appendChild(p);
+  for(const l of links){
+    if(!/^https:\/\//.test(l.url||'')) continue;
+    const row=document.createElement('div');
+    const a=document.createElement('a'); a.href=l.url; a.target='_blank'; a.rel='noopener'; a.textContent=l.email||'Open';
+    const b=document.createElement('button'); b.type='button'; b.textContent='Copy link';
+    b.onclick=async()=>{ try{ await navigator.clipboard.writeText(l.url); b.textContent='Copied'; }catch(_){ b.textContent='Copy blocked'; } };
+    row.append(a,' ',b); list.appendChild(row);
+  }
+  msg.appendChild(list);
+}
 $('#signBtn').onclick = () => {
   const d=read();
   $('#sCName').value=d.cName||''; $('#sCEmail').value=d.cEmail||'';
@@ -702,6 +721,7 @@ $('#signForm').addEventListener('submit', async (e) => {
     const out = await r.json().catch(()=>({}));
     if(!r.ok) throw new Error(out.error || `Send failed (${r.status})`);
     say(`Sent. ${body.sendInOrder? body.signers[0].email+' signs first, then '+body.signers[1].email : 'Both signers'} will get an email from OpenSign.`, 'ok');
+    showLinks(out.links);
   }catch(err){ say(err.message,'err'); go.disabled=false; }
 });
 })();

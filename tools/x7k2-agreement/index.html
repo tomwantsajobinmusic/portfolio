@@ -582,7 +582,6 @@ function render(){
     <div data-signer="creator"><div class="line"></div><small>Creator: ${d.cName? esc(d.cName):'________'}${d.cBiz? ' · '+esc(d.cBiz):''}</small><small class="date">Date: ____________</small>${d.cEmail||d.cPhone? `<small>${esc([d.cEmail,d.cPhone].filter(Boolean).join(' · '))}</small>`:''}</div>
     <div data-signer="client"><div class="line"></div><small>Client: ${d.clName? esc(d.clName):'________'}${d.clBiz? ' · '+esc(d.clBiz):''}</small><small class="date">Date: ____________</small>${d.clEmail||d.clPhone? `<small>${esc([d.clEmail,d.clPhone].filter(Boolean).join(' · '))}</small>`:''}</div>
   </div>`;
-  h += `<p class="disclaimer">This template is a starting point and not legal advice. Laws vary by state and country; for high-value jobs or anything unusual, have a lawyer review it.</p>`;
 
   doc.innerHTML = h;
   try{ localStorage.setItem(KEY, JSON.stringify(d)); $('#status').textContent='Draft saved in this browser'; }catch(e){}
